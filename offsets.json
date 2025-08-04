@@ -26,7 +26,9 @@
         "rankedprogress": "0xD0",
         "projectilespeed": "0x1D40",
         "projectilegravity": "0x1F98",
-        "username": "0xB08"
+        "username": "0xB08",
+        "BoneCache": "0x5D8",
+
     },
     "weaponoffsets": {
         "currentweapon": "0xAF0",
